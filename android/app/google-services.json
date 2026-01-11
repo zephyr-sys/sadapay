@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "393246606830",
+    "project_id": "sadapay-b1d08",
+    "storage_bucket": "sadapay-b1d08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393246606830:android:2f722a4575de8820cb3aff",
+        "android_client_info": {
+          "package_name": "com.example.sadapayclone2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOGnhBf9SGP1gP-4iG8SSrVgdOkW5B41k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
